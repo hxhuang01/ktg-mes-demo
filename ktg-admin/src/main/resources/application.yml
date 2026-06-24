@@ -144,7 +144,7 @@ minio:
 # 原.NET系统SerConfig.wjs值
 plc:
   serial:
-    enabled: false          # 是否启用串口定时采集
+    enabled: false          # 是否启用串口定时采集1
     port-name: COM3         # 串口名(Windows: COMx, Linux: /dev/ttyUSB0)
     baud-rate: 2400         # 波特率(原系统 SerConfig.wjs)
     data-bits: 8            # 数据位
