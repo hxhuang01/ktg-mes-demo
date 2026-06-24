@@ -141,6 +141,7 @@ minio:
   bucketName: lx-mes
 
 # PLC 串口采集配置(欧姆龙 Host Link)
+# 原.NET系统SerConfig.wjs值
 plc:
   serial:
     enabled: false          # 是否启用串口定时采集
@@ -150,6 +151,16 @@ plc:
     stop-bits: 1            # 停止位
     parity: EVEN            # 校验位 NONE/ODD/EVEN
     unit-no: "00"           # PLC 单元号(节点号)
+# 微信群沟通截图
+#plc:
+#  serial:
+#    enabled: true
+#    port-name: COM3        # 按实际上位机串口
+#    baud-rate: 57600       # ← 改成 57600
+#    data-bits: 7           # ← 改成 7
+#    stop-bits: 2           # ← 改成 2
+#    parity: EVEN           # E = 偶校验,不变
+#    unit-no: "00"
     read-timeout: 1000      # 读超时(ms)
     poll-interval: 5000     # 轮询周期(ms)
     read-command: RD        # 读取命令码(RD=读DM区)
